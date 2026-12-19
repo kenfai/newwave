@@ -191,3 +191,7 @@ List of modern software and technology for development.
 
 ## Repository
 - https://getstack.dev/
+
+## Domains Registrar
+- https://www.namecheap.com/
+- https://porkbun.com/
